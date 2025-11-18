@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Penerima Beasiswa 1000 Cendekia</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard Penerima Beasiswa 1000 Cendekia Luar Negeri</h1>
+    <p>Nirmala Kusuma Dewi - NIM: SI20230027 - Prodi: Sistem Informasi</p>
+  </header>
+
+  <div class="filter">
+    <label for="tahunSelect">Pilih Tahun: </label>
+    <select id="tahunSelect"></select>
+  </div>
+
+  <main class="dashboard-scroll">
+    <section class="chart-wrapper">
+        <h3>Jumlah Penerima Beasiswa per Kabupaten/Kota</h3>
+      <canvas id="barChartKab"></canvas>
+      
+    </section>
+    <section class="chart-wrapper">
+          <h3>Tren Jumlah Penerima Beasiswa per Tahun</h3>
+      <canvas id="lineChartTahun"></canvas>
+    
+    </section>
+    <section class="chart-wrapper">
+        <h3>Jumlah Penerima Beasiswa per Negara Tujuan</h3>
+      <canvas id="barChartNegara"></canvas>
+    </section>
+    <section class="chart-wrapper">
+        <h3>Jumlah Penerima Beasiswa per Universitas</h3>
+      <canvas id="barChartUniv"></canvas>
+    </section>
+    <section class="chart-wrapper">
+        <h3>Jumlah Penerima Beasiswa per Kabupaten/Kota per Tahun</h3>
+      <canvas id="stackedBarChartKabTahun"></canvas>
+    </section>
+  </main>
+
+  <footer>Dashboard Penerima Beasiswa 1000 Cendekia Luar Negeri - UTS Visualisasi Data</footer>
+  <script src="script.js"></script>
+</body>
+</html>

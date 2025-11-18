@@ -1,0 +1,64 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #f0f4f8;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(90deg, #36A2EB, #4BC0C0);
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 1em;
+}
+
+.filter {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.filter select {
+  padding: 5px 10px;
+  font-size: 1em;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(90deg, #36A2EB, #4BC0C0);
+  color: white;
+  margin-top: 20px;
+}
+
+.dashboard-scroll {
+  max-height: 75vh;
+  overflow-y: auto;
+  padding: 0 20px;
+}
+
+.chart-wrapper {
+  background: white;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  max-height: 350px; /* sesuai layar 14/15 inci */
+}
+
+.chart-wrapper canvas {
+  max-height: 280px;
+  width: 100% !important;
+}
